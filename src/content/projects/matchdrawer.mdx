@@ -1,0 +1,25 @@
+---
+title: "MatchDrawer"
+description: "Offline-first, multi-tab whiteboard built on Excalidraw with encrypted share links and cloud sync"
+date: "2026-12-01"
+mainstack: ["React"]
+stack: ["React", "Vite", "TypeScript", "Excalidraw", "IndexedDB", "Dexie", "NestJS", "Drizzle ORM", "PostgreSQL", "PWA"]
+role: "Fullstack Developer"
+status: "live"
+url: "https://matchdraw.itsmatcha.vip"
+featured: true
+---
+
+# Overview
+
+MatchDrawer is a personal, offline-first, multi-tab whiteboard. It embeds the open-source Excalidraw editor and wraps it with its own tab system, local persistence, cloud sync, and encrypted read-only share links. Every board autosaves locally and reopens where it was left, while optional sign-in syncs tabs across devices.
+
+# Architecture
+
+* React 19, Vite, and TypeScript single-page app
+* Excalidraw 0.18.1 embedded as the drawing canvas rather than forked
+* IndexedDB via Dexie for per-tab scenes, tab order, and autosave
+* Custom tab bar with drag reordering, a tab switcher, shortcuts, and backup/restore
+* NestJS API with Drizzle ORM and PostgreSQL for sync and sharing
+* Encrypted share links where the key stays in the URL fragment and never reaches the server
+* Installable PWA with a service worker and self-hosted fonts for offline use

@@ -1,0 +1,25 @@
+---
+title: "Taarufwithyou"
+description: "Taaruf companion platform — participant profiles, compatibility scoring, and admin-monitored matchmaking"
+date: "2026-11-01"
+mainstack: ["Next.js"]
+stack: ["Next.js", "NestJS", "PostgreSQL", "Prisma", "Google OAuth", "Web Push", "PWA"]
+role: "Fullstack Developer"
+status: "live"
+url: "https://taarufwithyou.yukngajibogor.com"
+featured: true
+---
+
+# Overview
+
+Taarufwithyou is a platform that supports the taaruf (Islamic matchmaking) process. Participants build detailed profiles, define their matching criteria, and receive compatibility scores as an early reference rather than an absolute verdict. The actual introduction is then facilitated and monitored by admins, followed by a proposal flow with a dedicated state machine.
+
+# Architecture
+
+* pnpm monorepo with a NestJS API and a Next.js App Router web app
+* PostgreSQL with Prisma as the ORM and migration tool
+* Google OAuth as the single authentication method, issuing JWT sessions via httpOnly cookies
+* Separate 16-category profile and 6-criterion matching modules with independent completion states
+* Role-based experience for participants, admins, and superadmins
+* Web push and in-app notifications
+* Deployed on a VPS with separate web and API processes
