@@ -11,7 +11,7 @@ const availabilityStyles: Record<string, { dot: string; text: string; label: str
 
 export default function Home() {
   const profile = getProfile();
-  const featured = getFeaturedProjects();
+  const featured = getFeaturedProjects().slice(0, 3);
   const availability = availabilityStyles[profile.availability] ?? availabilityStyles.closed;
 
   return (
